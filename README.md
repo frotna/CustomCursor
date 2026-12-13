@@ -30,7 +30,7 @@ com.customcursor.app/
 
 ## Method 1: Accessibility Service + Overlay (No Root)
 
-**How it works:**
+**How it works: **
 1. `CursorAccessibilityService` registers as an Android Accessibility Service
 2. On connect it adds a `TYPE_ACCESSIBILITY_OVERLAY` transparent window via `WindowManager`
 3. The overlay window captures `MotionEvent` with `SOURCE_MOUSE` to track raw cursor X/Y coordinates
